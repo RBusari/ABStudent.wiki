@@ -1,2 +1,2 @@
 Welcome to the ABStudent wiki!
-# лала
+- I still don't get it.
